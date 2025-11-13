@@ -1,0 +1,67 @@
+button,
+input[type="button"],
+input[type="reset"],
+input[type="submit"],
+.button {
+	border: 1px solid;
+	border-color: var(--button-border-color);
+	border-radius: 3px;
+	background-color: var(--button-bg-color);
+	color: rgba(255, 255, 255, 0.8);
+	padding: 1.2rem 1.6rem;
+	@include fluid-type($screen-min, $screen-max, $font__size-sm-min, $font__size-sm);
+	line-height: 1;
+	cursor:pointer;
+
+
+
+	&:hover {
+		border-color: var(--button-border-color-hover);
+		background-color: var(--button-bg-color-hover);
+		color: rgba(255, 255, 255, 0.9);
+	}
+
+	&:active,
+	&:focus {
+		border-color: var(--button-border-color-focus);
+		color: rgba(255, 255, 255, 0.9);
+	}
+	&:focus-visible {
+		border-width:1px;
+	}
+	&:visited {
+		color: rgba(255, 255, 255, 0.9);
+	}
+	&[disabled] {
+		pointer-events: none;
+		opacity:.3;
+	}
+
+
+	&.link {
+		background-color: transparent;
+		padding: 0;
+		line-height: inherit;
+		color: var(--color-link);
+		border:none;
+		transition: all .3s ease;
+
+		&:visited {
+			color: var(--color-link-visited);
+		}
+
+		&:hover,
+		&:focus,
+		&:active {
+			color: var(--color-link-hover);
+		}
+
+		&:focus {
+			outline: thin dotted;
+		}
+
+	}
+}
+.button {
+	display: inline-block;
+}

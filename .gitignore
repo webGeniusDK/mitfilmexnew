@@ -1,0 +1,113 @@
+*~
+.DS_Store
+.svn
+.cvs
+*.bak
+*.swp
+Thumbs.db
+ssh.exe.stackdump
+
+#PHP Storm
+.idea/
+
+# wordpress specific
+wp-config.php
+wp-config*.php
+wp-content/uploads/
+wp-content/webp-express/log/
+wp-content/blogs.dir/
+wp-content/upgrade/*
+wp-content/backup-db/*
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/cache/*
+wp-content/cache/supercache/*
+wp-content/themes/mitfilmex/pre/node_modules/
+wp-content/themes/mitfilmex/css/
+wp-content/themes/mitfilmex/style.css.map
+wp-content/themes/mitfilmex/style.css.min.map
+wp-content/themes/mitfilmex/cookie-policy-template.htm
+wp-content/themes/mitfilmex/webgenius.local+1.pem
+wp-content/themes/mitfilmex/webgenius.local+1-key.pem
+wp-content/db.php
+wp-content/debug.log
+wp-content/ai1wm-backups/
+.idea/workspace.xml
+wp-content/themes/twenty*
+
+wp-content/debug-wamp.log
+.htaccess
+
+
+# WordPress Multisite specific
+wp-content/upgrade-temp-backup/
+wp-content/upgrade/
+wp-content/languages/plugins/
+wp-content/languages/themes/
+
+# Local by Flywheel specific
+local-xdebuginfo.php
+admin-unlock.php
+
+# Old config files
+wp-config_old.php
+
+# Additional backup/temporary files
+*.sql
+*.sql.gz
+/sql/
+
+# Debug logs (already have debug.log, but adding variations)
+wp-content/debug-wamp.log
+
+
+# All node modules folders
+/node_modules/
+
+# wpengine specific
+.smushit-status
+.gitattributes
+_wpeprivate
+wp-content/object-cache.php
+wp-content/mu-plugins/mu-plugin.php
+wp-content/mu-plugins/sanitize.php
+wp-content/mu-plugins/slt-force-strong-passwords.php
+wp-content/mu-plugins/limit-login-attempts
+wp-content/mu-plugins/wpengine-common
+wp-content/mysql.sql
+
+# large/disallowed file types
+# a CDN should be used for these
+*.hqx
+*.bin
+*.exe
+*.dll
+*.deb
+*.dmg
+*.iso
+*.img
+*.msi
+*.msp
+*.msm
+*.mid
+*.midi
+*.kar
+*.mp3
+*.ogg
+*.m4a
+*.ra
+*.3gpp
+*.3gp
+*.mp4
+*.mpeg
+*.mpg
+*.mov
+*.webm
+*.flv
+*.m4v
+*.mng
+*.asx
+*.asf
+*.wmv
+*.avi
+.idea/workspace.xml

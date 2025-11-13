@@ -1,0 +1,24 @@
+a {
+	color: var(--color-link);
+	text-decoration: none;
+	transition: all .3s ease;
+
+	&:visited {
+		color: var(--color-link-visited);
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+		color: var(--color-link-hover);
+	}
+
+	&:focus {
+		outline: thin dotted;
+	}
+
+	&:hover,
+	&:active {
+		outline: 0;
+	}
+}
